@@ -1,0 +1,5 @@
+Item Name,Current Quantity,Reorder Threshold,Priority,Reorder Quantity
+Rice,20,50,Low,30
+Oil,10,25,Low,15
+Soap,5,20,Low,15
+Milk,15,15,Low,0
